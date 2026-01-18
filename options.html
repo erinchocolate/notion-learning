@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notion Learning Tracker - Settings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="options-container">
+    <h1>Notion Learning Tracker Settings</h1>
+
+    <form id="settings-form">
+      <div class="form-group">
+        <label for="api-key">Notion API Key (Internal Integration Token)</label>
+        <input type="password" id="api-key" placeholder="secret_...">
+        <small>Get this from your <a href="https://www.notion.so/my-integrations" target="_blank">Notion integrations page</a></small>
+      </div>
+
+      <div class="form-group">
+        <label for="database-id">Database ID</label>
+        <input type="text" id="database-id" placeholder="32-character ID from database URL">
+        <small>The 32-character string in your database URL</small>
+      </div>
+
+      <button type="submit" class="primary-btn">Save Settings</button>
+      <div id="status" class="status"></div>
+    </form>
+
+    <div class="instructions">
+      <h2>Setup Instructions</h2>
+      <ol>
+        <li>Go to <a href="https://www.notion.so/my-integrations" target="_blank">https://www.notion.so/my-integrations</a></li>
+        <li>Click "New integration" and name it "Learning Tracker"</li>
+        <li>Copy the "Internal Integration Token" (starts with "secret_")</li>
+        <li>Open your "learning" database in Notion</li>
+        <li>Click "..." menu → "Add connections" → select your integration</li>
+        <li>Copy the database ID from the URL:
+          <br><code>notion.so/workspace/<strong>DATABASE_ID</strong>?v=...</code>
+        </li>
+        <li>Paste both values above and click "Save Settings"</li>
+      </ol>
+
+      <h3>Database Fields Required</h3>
+      <p>Your database should have these properties:</p>
+      <ul>
+        <li><strong>name</strong> (title) - Page title</li>
+        <li><strong>link</strong> (url) - Page URL</li>
+        <li><strong>date</strong> (date) - Date added</li>
+        <li><strong>status</strong> (select) - With option "inprogress"</li>
+      </ul>
+    </div>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Build artifacts
+*.zip
+*.crx
+*.pem
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/

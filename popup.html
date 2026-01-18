@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notion Learning Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="popup-container">
+    <h1>Learning Tracker</h1>
+    <div id="page-info">
+      <p class="label">Title:</p>
+      <p id="page-title" class="value">Loading...</p>
+      <p class="label">URL:</p>
+      <p id="page-url" class="value truncate">Loading...</p>
+    </div>
+    <button id="save-btn" class="primary-btn">Save to Notion</button>
+    <div id="status" class="status"></div>
+    <a href="#" id="options-link" class="options-link">Configure API settings</a>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
